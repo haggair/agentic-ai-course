@@ -6,6 +6,7 @@
 <meta property="og:title" content="Agentic AI: From First Principles to Production">
 <meta property="og:description" content="35 free lecture slide decks based on The Hitchhiker's Guide to Agentic AI (arXiv:2606.24937).">
 <meta property="og:image" content="https://haggair.github.io/agentic-ai-course/assets/banner.png">
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/logo_256.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
 <style>
@@ -27,6 +28,11 @@ a{color:var(--blue)}
 .cta a{text-decoration:none;padding:10px 18px;border-radius:6px;font-weight:500;border:1.5px solid rgba(255,255,255,.7);color:#fff}
 .cta a.main{background:var(--orange);border-color:var(--orange)}
 .cta a:hover{filter:brightness(1.1)}
+.hero .in{display:flex;align-items:center;gap:32px}.hero .txt{flex:1;min-width:0}
+.hero .logo{height:340px;width:auto;flex:none;filter:drop-shadow(0 8px 24px rgba(0,0,0,.35));animation:walk 3.2s ease-in-out infinite}
+@keyframes walk{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.hero .logo{animation:none}}
+nav.top a.brand{padding:0 6px 0 0}nav.top a.brand:hover{background:none}nav.top a.brand img{height:34px;display:block}
 nav.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #e5e7eb}
 nav.top .in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:6px;padding:10px 24px;flex-wrap:wrap}
 nav.top a{text-decoration:none;color:var(--navy);font-weight:500;font-size:.93rem;padding:6px 10px;border-radius:5px}
@@ -64,12 +70,12 @@ main{max-width:1180px;margin:0 auto;padding:12px 24px 40px}
 .empty{display:none;color:var(--gray);margin-top:30px}
 footer{background:var(--navy);color:#cfdbe8;margin-top:56px;padding:34px 24px}
 footer .in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr;gap:28px}
-footer a{color:#fff}footer h4{color:#fff;margin:0 0 6px}
+footer .in>div{min-width:0}footer a{color:#fff}footer h4{color:#fff;margin:0 0 6px}
 footer pre{background:rgba(255,255,255,.07);color:#e5edf5;padding:12px;border-radius:6px;font-size:.78rem;overflow:auto}
-@media (max-width:820px){html{scroll-padding-top:150px}.intro,footer .in{grid-template-columns:1fr}nav.top input{margin-left:0;width:100%}}
+@media (max-width:820px){html{scroll-padding-top:150px}.hero .in{flex-direction:column;align-items:stretch;gap:8px}.hero .logo{order:-1;height:150px;align-self:center}.hero{padding-top:32px}.intro,footer .in{grid-template-columns:1fr}nav.top input{margin-left:0;width:100%}}
 </style></head>
 <body>
-<div class="hero"><div class="in">
+<div class="hero"><div class="in"><div class="txt">
   <h1>Agentic AI</h1>
   <div class="sub">From First Principles to Production</div>
   <div class="bar"></div>
@@ -77,8 +83,8 @@ footer pre{background:rgba(255,255,255,.07);color:#e5edf5;padding:12px;border-ra
   <p>The course follows the book <a href="https://arxiv.org/abs/2606.24937"><i>The Hitchhiker's Guide to Agentic AI: From Foundations to Systems</i></a> chapter by chapter. Every deck links to its chapter and, where one exists, to a runnable notebook.</p>
   <div class="stats"><div><b>35</b>lectures</div><div><b>2,108</b>slides</div><div><b>6</b>parts</div><div><b>CC BY-SA 4.0</b>free to reuse</div></div>
   <div class="cta"><a class="main" href="#start">Start with Lecture 00</a><a href="https://arxiv.org/abs/2606.24937">Read the book</a><a href="https://github.com/haggair/agentic-ai-book">Companion code</a><a href="https://github.com/haggair/agentic-ai-course">GitHub repo</a></div>
-</div></div>
-<nav class="top"><div class="in"><a href="#start">Start here</a><a href="#part-i">Part I</a><a href="#part-ii">Part II</a><a href="#part-iii">Part III</a><a href="#part-iv">Part IV</a><a href="#part-v">Part V</a><a href="#part-vi">Part VI</a><input id="q" type="search" placeholder="Search lectures, e.g. GRPO, MCP, memory" aria-label="Search lectures"></div></nav>
+</div><img class="logo" src="assets/logo.png" alt="Hitchhiking robot, the course logo"></div></div>
+<nav class="top"><div class="in"><a class="brand" href="#" aria-label="Back to top"><img src="assets/logo_256.png" alt=""></a><a href="#start">Start here</a><a href="#part-i">Part I</a><a href="#part-ii">Part II</a><a href="#part-iii">Part III</a><a href="#part-iv">Part IV</a><a href="#part-v">Part V</a><a href="#part-vi">Part VI</a><input id="q" type="search" placeholder="Search lectures, e.g. GRPO, MCP, memory" aria-label="Search lectures"></div></nav>
 <main>
 <div class="intro">
   <div class="box"><h2>About the course</h2>
