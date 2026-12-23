@@ -10,7 +10,7 @@
 
 # Agentic AI: From First Principles to Production
 
-Lecture slides for a full course on building agentic AI systems, from the transformer up to production multi-agent deployments. The course follows the book [*The Hitchhiker's Guide to Agentic AI: From Foundations to Systems*](https://arxiv.org/abs/2606.24937) (version 1.5) chapter by chapter, so every deck has a matching chapter you can read for the full treatment, derivations and references.
+Lecture slides by [Haggai Roitman](https://sites.google.com/view/haggai-roitman/home) for a full course on building agentic AI systems, from the transformer up to production multi-agent deployments. The course follows the book [*The Hitchhiker's Guide to Agentic AI: From Foundations to Systems*](https://arxiv.org/abs/2606.24937) (version 1.5) chapter by chapter, so every deck has a matching chapter you can read for the full treatment, derivations and references.
 
 The central idea of the course is that good agentic systems come from understanding the whole pipeline, not one layer of it. The lectures therefore move in dependency order: the model, how it is trained, how it reasons, how it is measured, and finally how it acts. One running example, the **Guardian Angel System (GAS)**, a multi-agent system for continuous supervision of diabetic patients, ties the parts together; many lectures add a piece to it.
 
@@ -148,7 +148,7 @@ Where the field is heading, plus the math refresher (linear algebra, calculus, p
 
 ## About the book
 
-*The Hitchhiker's Guide to Agentic AI: From Foundations to Systems* by Haggai Roitman is a practitioner's reference covering the full stack of agentic AI, from first principles to production deployment. It is freely available on arXiv: [https://arxiv.org/abs/2606.24937](https://arxiv.org/abs/2606.24937). Companion code with runnable notebooks and the complete GAS capstone lives at [haggair/agentic-ai-book](https://github.com/haggair/agentic-ai-book).
+*The Hitchhiker's Guide to Agentic AI: From Foundations to Systems* by [Haggai Roitman](https://sites.google.com/view/haggai-roitman/home) is a practitioner's reference covering the full stack of agentic AI, from first principles to production deployment. It is freely available on arXiv: [https://arxiv.org/abs/2606.24937](https://arxiv.org/abs/2606.24937). Companion code with runnable notebooks and the complete GAS capstone lives at [haggair/agentic-ai-book](https://github.com/haggair/agentic-ai-book).
 
 If you use these slides or the book, please cite:
 
