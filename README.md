@@ -1,6 +1,7 @@
 <p align="center"><img src="assets/banner.png" alt="Agentic AI: From First Principles to Production" width="100%"></p>
 
 <p align="center">
+  <a href="https://haggair.github.io/agentic-ai-course/"><img src="https://img.shields.io/badge/website-course%20page-E07B39" alt="Course website"></a>
   <a href="https://arxiv.org/abs/2606.24937"><img src="https://img.shields.io/badge/book-arXiv%3A2606.24937-b31b1b" alt="Book on arXiv"></a>
   <a href="https://github.com/haggair/agentic-ai-book"><img src="https://img.shields.io/badge/code-companion%20notebooks-1F3B5B" alt="Companion notebooks"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-E07B39" alt="License: CC BY-SA 4.0"></a>
@@ -15,6 +16,7 @@ The central idea of the course is that good agentic systems come from understand
 
 ## How to use this repository
 
+- **Prefer a web page?** The same course, with search, is at **[haggair.github.io/agentic-ai-course](https://haggair.github.io/agentic-ai-course/)**.
 - **Click a lecture title** to open the slides in GitHub's PDF viewer, or use **download** for a local copy. All decks are 16:9 PDFs.
 - **Click the book chapter** to jump straight to that chapter in the arXiv PDF of the book.
 - **Click the notebook link** to open the matching runnable notebook in the [companion code repository](https://github.com/haggair/agentic-ai-book). The notebooks need no GPU and no API key (the default backend is Ollama with open-weight models).
