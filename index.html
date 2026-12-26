@@ -33,6 +33,9 @@ a{color:var(--blue)}
 @keyframes walk{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @media (prefers-reduced-motion:reduce){.hero .logo{animation:none}}
 nav.top a.brand{padding:0 6px 0 0}nav.top a.brand:hover{background:none}nav.top a.brand img{height:34px;display:block}
+.support{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:26px;padding:14px 18px;background:rgba(255,221,0,.12);border:1px solid rgba(255,221,0,.45);border-radius:10px;max-width:fit-content}
+.support>span{color:#fff;font-size:1rem}.support .bmc-btn-container{display:inline-flex}
+.support.foot{background:none;border:none;padding:0;margin:8px 0 0}
 nav.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #e5e7eb}
 nav.top .in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:6px;padding:10px 24px;flex-wrap:wrap}
 nav.top a{text-decoration:none;color:var(--navy);font-weight:500;font-size:.93rem;padding:6px 10px;border-radius:5px}
@@ -83,6 +86,7 @@ footer pre{background:rgba(255,255,255,.07);color:#e5edf5;padding:12px;border-ra
   <p>The course follows the book <a href="https://arxiv.org/abs/2606.24937"><i>The Hitchhiker's Guide to Agentic AI: From Foundations to Systems</i></a> chapter by chapter. Every deck links to its chapter and, where one exists, to a runnable notebook.</p>
   <div class="stats"><div><b>35</b>lectures</div><div><b>2,108</b>slides</div><div><b>6</b>parts</div><div><b>CC BY-SA 4.0</b>free to reuse</div></div>
   <div class="cta"><a class="main" href="#start">Start with Lecture 00</a><a href="https://arxiv.org/abs/2606.24937">Read the book</a><a href="https://github.com/haggair/agentic-ai-book">Companion code</a><a href="https://github.com/haggair/agentic-ai-course">GitHub repo</a></div>
+  <div class="support"><span>The course is free and stays free. If it helped you, a coffee keeps it going.</span><script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="haggair" data-color="#FFDD00" data-emoji="" data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff" ></script></div>
 </div><img class="logo" src="assets/logo.png" alt="Hitchhiking robot, the course logo"></div></div>
 <nav class="top"><div class="in"><a class="brand" href="#" aria-label="Back to top"><img src="assets/logo_256.png" alt=""></a><a href="#start">Start here</a><a href="#part-i">Part I</a><a href="#part-ii">Part II</a><a href="#part-iii">Part III</a><a href="#part-iv">Part IV</a><a href="#part-v">Part V</a><a href="#part-vi">Part VI</a><input id="q" type="search" placeholder="Search lectures, e.g. GRPO, MCP, memory" aria-label="Search lectures"></div></nav>
 <main>
@@ -481,7 +485,8 @@ footer pre{background:rgba(255,255,255,.07);color:#e5edf5;padding:12px;border-ra
 <footer><div class="in">
   <div><h4>License</h4><p>These slides are released under the same license as the book, <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</a> (CC BY-SA 4.0). You may share and adapt them for any purpose, including commercially, if you give credit, link to the license, indicate changes, and share adaptations under the same license.</p>
   <p>Suggested attribution: <i>"Agentic AI: From First Principles to Production" lecture slides by Haggai Roitman, based on The Hitchhiker's Guide to Agentic AI (arXiv:2606.24937), CC BY-SA 4.0.</i></p></div>
-  <div><h4>Cite the book</h4><pre>@misc{roitman2026agentic,
+  <div><h4>Support the course</h4><p>Slides, book and notebooks are free. If they helped you, you can say thanks with a coffee.</p><div class="support foot"><script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="haggair" data-color="#FFDD00" data-emoji="" data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff" ></script></div>
+  <h4 style="margin-top:22px">Cite the book</h4><pre>@misc{roitman2026agentic,
   title  = {The Hitchhiker's Guide to Agentic AI:
             From Foundations to Systems},
   author = {Roitman, Haggai},
